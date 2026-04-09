@@ -37,6 +37,7 @@
     <div class="container">
         <h1>Color Magic</h1>
         <p>Show the Magic</p>
+        <p>Current Color: <span id="colorName">#FFFFFF</span></p>
         <button id="colorBtn">Click</button>
     </div>
 
@@ -48,6 +49,7 @@
             // Random color generate karne ka logic
             const randomColor = '#' + Math.floor(Math.random()*16777215).toString(16);
             document.body.style.backgroundColor = randomColor;
+            document.getElementById('colorName').innerText = randomColor;
         });
     </script>
 
