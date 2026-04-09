@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Project</title>
+    <style>
+        /* CSS: Look and Design */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            transition: background 0.5s; /* Smooth color change */
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            background-color: #007bff;
+            color: white;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Color Magic</h1>
+        <p>Show the Magic</p>
+        <button id="colorBtn">Click</button>
+    </div>
+
+    <script>
+        // JavaScript: Brain (Logic)
+        const btn = document.getElementById('colorBtn');
+
+        btn.addEventListener('click', function() {
+            // Random color generate karne ka logic
+            const randomColor = '#' + Math.floor(Math.random()*16777215).toString(16);
+            document.body.style.backgroundColor = randomColor;
+        });
+    </script>
+
+</body>
+</html>
